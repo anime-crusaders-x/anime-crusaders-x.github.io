@@ -407,9 +407,7 @@
       "meta",
       "team",
       "mythic",
-      "beginner-guide",
-      "gojo-vs-sukuna",
-      "ai"
+      "beginner-guide"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -560,8 +558,7 @@
       "value-list",
       "team",
       "beginner-guide",
-      "characters",
-      "ai"
+      "characters"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -801,9 +798,7 @@
       "tier-list",
       "codes",
       "team",
-      "mythic",
-      "gojo-vs-sukuna",
-      "ai"
+      "mythic"
     ],
     "lastReviewed": "2026-11-24",
     "parentSlug": "",
@@ -991,8 +986,7 @@
     "relatedSlugs": [
       "units",
       "verification",
-      "meta",
-      "gojo-vs-sukuna"
+      "meta"
     ],
     "lastReviewed": "2026-11-24",
     "parentSlug": "",
@@ -1314,178 +1308,6 @@
       "tier-list",
       "units",
       "value-list"
-    ],
-    "lastReviewed": "2026-11-30",
-    "parentSlug": "",
-    "screenshots": []
-  },
-  {
-    "enabled": true,
-    "slug": "gojo-vs-sukuna",
-    "pageType": "guide",
-    "navLabel": "Gojo Vs Sukuna",
-    "title": "Gojo Vs Sukuna Anime Crusaders X (2026) – Tips & Strategy",
-    "description": "Get more out of gojo vs sukuna in Anime Crusaders X on Roblox: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for 2026.",
-    "navVisible": true,
-    "hero": {
-      "heading": "Gojo Vs Sukuna Anime Crusaders X: Strategy, Key Mechanics & What to Avoid",
-      "lead": "If you searched for “Gojo vs Sukuna Anime Crusaders X,” don’t spend resources or change your squad based on the matchup name alone. First check whether the name you saw appears on a roster entry, a stage, or a game announcement. If it appears on a unit, check which abilities are available at its current level before deciding whether to upgrade. If it appears on a stage, read the objective before swapping anyone out of your lineup. Those checks tell you whether you need a unit comparison or a stage strategy.",
-      "eyebrow": "Guide"
-    },
-    "sections": [
-      {
-        "id": "check-game-announcements-before-treating-gojo-vs-sukuna-as-an-event",
-        "heading": "Check Game Announcements Before Treating Gojo vs Sukuna as an Event",
-        "intro": "The game’s description says its communications server shares news and sneak peeks. Check those announcements for specific details before treating “Gojo vs Sukuna” as an event, boss fight, or progression requirement. The available game information does not confirm a matchup by that name or explain what players should do for one.",
-        "paragraphs": [
-          "Look for an announcement that names the content and explains what it is. A character name or matchup phrase by itself does not establish that there is a playable event, a stage objective, or a requirement to change your team. Until the game provides those details, avoid spending upgrade resources or rebuilding your squad solely because you saw the phrase.",
-          "If either name appears in your roster, check the unit’s current abilities before upgrading; the units guide covers broader team comparisons. If the name appears in a stage, use that stage’s displayed objective to decide whether your lineup needs to change. Those checks help identify whether you are looking at a unit choice or stage-specific content.",
-          "A standalone matchup strategy needs confirmed details about the activity and its requirements. Check the game’s announcements for that information before relying on predictions or treating the matchup as part of progression."
-        ],
-        "table": {
-          "caption": "Gojo Vs Sukuna Anime Crusaders X at a Glance",
-          "columns": [
-            "Topic",
-            "What you'll find"
-          ],
-          "rows": [
-            [
-              "Check Game Announcements Before Treating Gojo vs Sukuna as an Event",
-              "The game’s description says its communications server shares news and sneak peeks."
-            ],
-            [
-              "Check Current Abilities Before Upgrading a Unit",
-              "If Gojo or Sukuna appears in your roster, compare that unit with the teammate it would replace."
-            ]
-          ]
-        }
-      },
-      {
-        "id": "check-current-abilities-before-upgrading-a-unit",
-        "heading": "Check Current Abilities Before Upgrading a Unit",
-        "intro": "If Gojo or Sukuna appears in your roster, compare that unit with the teammate it would replace. Leveling can unlock abilities, so make two separate comparisons: what the candidate adds to your lineup now, and what it would add after unlocking the ability you want. A later unlock can be a reason to invest, but it isn't a reason to make the swap early.",
-        "paragraphs": [
-          "Use the Anime Crusaders X units guide to compare candidates by role and cost once you know which abilities each can use."
-        ],
-        "bullets": [
-          "Read the candidate's ability descriptions and separate what it can use now from what still needs to be unlocked.",
-          "If a locked ability is the main reason you'd make the swap, check the level requirement shown in the game before spending resources. If you can't see the requirement, don't assume the next level will unlock it.",
-          "If the candidate already has the ability you need, test it in the same stage with the rest of your lineup unchanged. Watch whether it fixes the problem without losing something your original teammate was handling."
-        ]
-      }
-    ],
-    "faq": [],
-    "relatedSlugs": [
-      "verification",
-      "meta",
-      "team"
-    ],
-    "lastReviewed": "2026-11-30",
-    "parentSlug": "",
-    "screenshots": []
-  },
-  {
-    "enabled": true,
-    "slug": "ai",
-    "pageType": "guide",
-    "navLabel": "AI",
-    "title": "Anime Crusaders X AI Guide (2026) – How It Works & Tips",
-    "description": "Anime Crusaders X AI explained on Roblox: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
-    "navVisible": true,
-    "hero": {
-      "heading": "Anime Crusaders X AI Guide: How It Works & Best Tips",
-      "lead": "The available Anime Crusaders X game information does not document an in-game AI system, AI-controlled units, or an AI setting. The official listing describes a tower-defense game built around collecting characters, fielding a team against enemy waves, and leveling units to unlock abilities. For practical team decisions, compare what a unit can do at its current level with the job your squad needs, then test one change at a time on the same stage. The sections below explain what is confirmed, how to evaluate a possible AI feature in-game, and which team-building mistakes to avoid.",
-      "eyebrow": "Guide"
-    },
-    "sections": [
-      {
-        "id": "what-the-game-listing-confirms-about-ai-and-combat",
-        "heading": "What the Game Listing Confirms About AI and Combat",
-        "intro": "The Roblox listing for Anime Crusaders X does not describe an AI mode, an AI toggle, or any controls for changing how units choose targets. If you’re looking for a specific feature, distinguish between a unit acting after you deploy it and a mode that takes over decisions such as where to place units. Seeing an attack after deployment does not, by itself, show that there’s an AI mode you can switch on.",
-        "paragraphs": [
-          "The combat and progression loop starts with your roster. You collect anime characters, choose which ones to bring, and place units along the enemy path to defend your base. Waves are what your lineup has to stop during a stage; leveling is what unlocks new abilities for your units. Those are separate parts of the loop: placing a character puts it to work in the defense, while raising its level changes what abilities it can bring to that defense.",
-          "If you see a control labeled AI or Auto in-game, read its description before using it. Look for the specific action it handles: choosing a target and placing a unit are different jobs, and a control for one does not imply it handles the other."
-        ],
-        "table": {
-          "caption": "Anime Crusaders X AI at a Glance",
-          "columns": [
-            "Topic",
-            "What you'll find"
-          ],
-          "rows": [
-            [
-              "What the Game Listing Confirms About AI and Combat",
-              "The Roblox listing for Anime Crusaders X does not describe an AI mode, an AI toggle, or any controls for changing how units choose targets."
-            ],
-            [
-              "Use Unit Roles and Leveling to Make Team Decisions",
-              "Start with the wave that gives your squad trouble."
-            ],
-            [
-              "Test One Lineup Change Before Committing Resources",
-              "Start with the stage you want to clear and pick one result to track."
-            ],
-            [
-              "Avoid Assuming Automation or Future Abilities",
-              "Use a tier ranking to narrow your options, not to predict whether a unit will clear a particular stage."
-            ]
-          ]
-        }
-      },
-      {
-        "id": "use-unit-roles-and-leveling-to-make-team-decisions",
-        "heading": "Use Unit Roles and Leveling to Make Team Decisions",
-        "intro": "Start with the wave that gives your squad trouble. If enemies are getting through with little damage taken, look at damage dealers (DPS) first. If your damage dealers are already doing their job, give a Support or Tank candidate a closer look, but check the unit's ability details to see whether it solves the problem. A role label helps you narrow the shortlist; the ability tells you why a unit belongs in the lineup.",
-        "paragraphs": [
-          "Leveling can unlock new abilities, so compare an upgrade to a unit you already field with bringing in a different unit at its current level. For a stage you're trying to clear now, favor the option that covers the gap with the least extra investment. If you're building for later stages, give the upgrade a specific goal: name the ability you want to unlock and the job it would take over.",
-          "For a closer look at role, cost, and team fit, use the Anime Crusaders X units guide."
-        ],
-        "bullets": [
-          "Before replacing a unit, name the job you would lose and decide who would cover it.",
-          "Before leveling a unit for a specific ability, check its unlock requirement and decide whether that ability is worth the investment."
-        ]
-      },
-      {
-        "id": "test-one-lineup-change-before-committing-resources",
-        "heading": "Test One Lineup Change Before Committing Resources",
-        "intro": "Start with the stage you want to clear and pick one result to track. If your usual lineup stalls at the same wave, use getting past that wave as your benchmark. Keep the units that handle the earlier waves, and choose a candidate you already own for the slot you want to change. Before swapping, write down what the new unit needs to fix and what the outgoing unit was doing well.",
-        "paragraphs": [
-          "Use the Anime Crusaders X Meta Guide to shortlist candidates and the Best Team Guide if you need help deciding which slot to change."
-        ],
-        "bullets": [
-          "Play the stage with your usual lineup and note where the run first starts to go wrong, not just where it ends.",
-          "Replay the same stage with one unit swapped in. Leave the rest of the lineup unchanged, hold off on upgrades between runs, and keep your approach with the other units as close to the first run as possible.",
-          "Check whether the swap gets you past the trouble spot without making an earlier wave harder. If the two runs were too different to compare, repeat the matchup before spending resources. If the swap solves one problem but creates another, note the trade-off before deciding whether to keep it."
-        ]
-      },
-      {
-        "id": "avoid-assuming-automation-or-future-abilities",
-        "heading": "Avoid Assuming Automation or Future Abilities",
-        "intro": "Use a tier ranking to narrow your options, not to predict whether a unit will clear a particular stage. Before benching a unit that already handles part of the stage well, ask what you would lose by replacing it. If the higher-ranked pick leaves that part of the stage exposed, its rank alone is not a reason to make the swap.",
-        "paragraphs": [
-          "Separate an ability you can use now from one the unit gains through leveling. If the locked ability is your main reason for picking the unit, treat it as a reason to consider a future upgrade, not a reason to change your lineup today. Before spending, check the unlock condition in-game rather than assuming the next level will be enough.",
-          "Don't build a lineup around automation you haven't seen work in-game. Likewise, if a run improves after you upgrade one unit and replace another, don't credit the improvement to either change on its own. That distinction matters when you're deciding which upgrade to pay for next."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "question": "How does AI work in Anime Crusaders X?",
-        "answer": "The official game listing describes collecting characters, deploying a team against enemy waves, and leveling units to unlock abilities. It does not describe an AI system or explain AI-controlled combat, so the confirmed team decisions remain roster selection, deployment, and leveling."
-      },
-      {
-        "question": "Is AI worth it in Anime Crusaders X?",
-        "answer": "There is no documented AI feature to evaluate in the available game description. For roster choices, use the stage you want to clear as the test, compare a candidate with the teammate it would replace, and judge the result in a controlled run."
-      },
-      {
-        "question": "What is the best AI strategy in Anime Crusaders X?",
-        "answer": "No AI strategy is documented in the available game information. A practical team-testing approach is to identify what your current squad lacks, make one lineup change, and compare runs on the same stage so you can see whether that specific change helps."
-      }
-    ],
-    "relatedSlugs": [
-      "units",
-      "verification",
-      "meta"
     ],
     "lastReviewed": "2026-11-30",
     "parentSlug": "",
