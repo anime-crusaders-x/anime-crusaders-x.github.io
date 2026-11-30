@@ -116,7 +116,10 @@
       "units",
       "updates",
       "meta",
-      "value-list"
+      "value-list",
+      "mythic",
+      "beginner-guide",
+      "characters"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -402,7 +405,11 @@
       "units",
       "updates",
       "meta",
-      "team"
+      "team",
+      "mythic",
+      "beginner-guide",
+      "gojo-vs-sukuna",
+      "ai"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -551,7 +558,10 @@
       "verification",
       "updates",
       "value-list",
-      "team"
+      "team",
+      "beginner-guide",
+      "characters",
+      "ai"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -790,7 +800,10 @@
       "verification",
       "tier-list",
       "codes",
-      "team"
+      "team",
+      "mythic",
+      "gojo-vs-sukuna",
+      "ai"
     ],
     "lastReviewed": "2026-11-24",
     "parentSlug": "",
@@ -851,7 +864,8 @@
     "relatedSlugs": [
       "tier-list",
       "codes",
-      "units"
+      "units",
+      "characters"
     ],
     "lastReviewed": "2026-11-24",
     "parentSlug": "",
@@ -977,9 +991,503 @@
     "relatedSlugs": [
       "units",
       "verification",
-      "meta"
+      "meta",
+      "gojo-vs-sukuna"
     ],
     "lastReviewed": "2026-11-24",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "mythic",
+    "pageType": "guide",
+    "navLabel": "Mythic",
+    "title": "Best Mythic In Anime Crusaders X Guide (2026) – How It Works",
+    "description": "Best Mythic In Anime Crusaders X explained on Roblox: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Roblox players.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Best Mythic In Anime Crusaders X Guide: How It Works & Best Tips",
+      "lead": "If you're looking for the best mythic in Anime Crusaders X, start with the unit tier list for the mode you play. A high rank can help you shortlist candidates, but it doesn't tell you which one will fix the wave your squad keeps losing to. Leveling unlocks abilities, so check what each candidate can do at its current level before planning an upgrade. If you already own two candidates, try changing one slot at a time on the same stage. The checklist below separates what to check before an upgrade from what to watch during a run.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "shortlist-units-for-the-mode-you-play",
+        "heading": "Shortlist Units for the Mode You Play",
+        "intro": "Use the Story, Infinite, or Expedition comparison in the Anime Crusaders X tier list to narrow your options. If you play more than one mode, make a shortlist for each before looking for overlap. That way, a unit you mainly want for Story stays in the running even if another looks like a better fit for Infinite.",
+        "paragraphs": [
+          "Use the Story, Infinite, or Expedition comparison in the Anime Crusaders X tier list to narrow your options. If you play more than one mode, make a shortlist for each before looking for overlap. That way, a unit you mainly want for Story stays in the running even if another looks like a better fit for Infinite."
+        ],
+        "table": {
+          "caption": "Best Mythic In Anime Crusaders X at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Shortlist Units for the Mode You Play",
+              "Use the Story, Infinite, or Expedition comparison in the Anime Crusaders X tier list to narrow your options."
+            ],
+            [
+              "Check Which Abilities Are Available Before Leveling",
+              "In Anime Crusaders X, you collect anime units, field a squad against enemy waves, and unlock new abilities by leveling those units."
+            ],
+            [
+              "Check What Your Squad Loses in a Swap",
+              "Before you give a Mythic a slot, make a two-column checklist for the stage you want to clear."
+            ],
+            [
+              "Test One Change on the Stage You're Stuck On",
+              "Make the Mythic swap the only difference between two runs on the same stage."
+            ]
+          ]
+        },
+        "bullets": [
+          "Compare Mythics with the same role first. If two entries serve different roles, read their role descriptions before using their tier placements to decide between them.",
+          "Keep units you own separate from units you would need to summon. The first group gives you options for your next run; the second is a list of targets to consider later.",
+          "Match your shortlist to your next goal. For Story progress, use the Story comparison to break a tie. If you want one Mythic to use across modes, look for a candidate whose role fits both of the modes you play most."
+        ]
+      },
+      {
+        "id": "check-which-abilities-are-available-before-leveling",
+        "heading": "Check Which Abilities Are Available Before Leveling",
+        "intro": "In Anime Crusaders X, you collect anime units, field a squad against enemy waves, and unlock new abilities by leveling those units. When comparing two Mythics you own, read each unit's ability descriptions in-game and separate the effects you can use right away from those that still require leveling.",
+        "paragraphs": [
+          "If one Mythic already has the effect you need and the other only gains it after leveling, favor the first for your next run. That doesn't make it the better long-term investment. The second is worth leveling if its future ability does something you'll still need after you clear the stage you're on."
+        ],
+        "bullets": [
+          "For each candidate, write down the ability you want to use and the effect described in-game so you're comparing what the abilities do, not just their names.",
+          "If the effect you want is still locked, make reaching that unlock your upgrade goal. Recheck the ability after leveling before relying on it in a run."
+        ]
+      },
+      {
+        "id": "check-what-your-squad-loses-in-a-swap",
+        "heading": "Check What Your Squad Loses in a Swap",
+        "intro": "Before you give a Mythic a slot, make a two-column checklist for the stage you want to clear. On the left, write what the incoming unit needs to fix. On the right, write what the outgoing unit already handles and name the teammate who would take over that job.",
+        "paragraphs": [
+          "For example, if enemies get through late but the unit you'd bench helps clear the early waves, don't judge the swap on late-wave performance alone. If nobody else can cover those early waves, keep that unit and look at a slot whose job another teammate already covers.",
+          "For help deciding which roles to keep across the whole lineup, see the Anime Crusaders X Best Team Guide."
+        ],
+        "bullets": [
+          "Incoming unit: Note where enemies start getting through and what the Mythic would need to do at that point.",
+          "Outgoing unit: Note which waves the current unit helps you clear and whether the remaining squad can handle those waves without it."
+        ]
+      },
+      {
+        "id": "test-one-change-on-the-stage-you-re-stuck-on",
+        "heading": "Test One Change on the Stage You're Stuck On",
+        "intro": "Make the Mythic swap the only difference between two runs on the same stage. Start with your current squad and note which wave stops you, then replace one unit with the Mythic you're considering. Keep the rest of the lineup and your usual approach the same so a new strategy doesn't muddy the comparison.",
+        "paragraphs": [
+          "Judge the swap at the wave that gave you trouble. If the Mythic gets you past it, check where the new lineup stalls next. If both runs end at the same wave, note whether the candidate helped with the enemies that stopped your first run. That's a reason to test again, not a reason to invest yet.",
+          "For the full testing procedure, see the Anime Crusaders X meta guide."
+        ],
+        "bullets": [
+          "If the swap makes an earlier wave harder, replay with your original lineup to see whether the setback repeats.",
+          "Prioritize the Mythic if it consistently gets you past the problem wave without costing you progress earlier in the stage."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a Mythic worth upgrading for the stage I'm stuck on?",
+        "answer": "Only prioritize it if you can name the job you need it to do. If your lineup handles most of the stage, keep the units doing that work and focus on the part where the squad falls short. A high ranking by itself doesn't tell you whether the candidate will solve that problem."
+      },
+      {
+        "question": "Should I build my next lineup around a Mythic I don't own yet?",
+        "answer": "Plan your next attempt with the characters you can already field. Pick the stage you want to clear, then look at which jobs your current squad handles well and where it needs help. That gives you a specific reason to consider a new summon instead of rebuilding around a unit you can't deploy yet."
+      },
+      {
+        "question": "Can I use a Mythic's combat rank to estimate its trade value?",
+        "answer": "No. A combat rank helps you decide whom to field or invest in for a mode; it doesn't tell you what a character is worth in a trade. Use the unit tier list for combat comparisons and the units guide to compare what each candidate would add to your squad."
+      }
+    ],
+    "relatedSlugs": [
+      "tier-list",
+      "verification",
+      "meta"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "beginner-guide",
+    "pageType": "guide",
+    "navLabel": "Beginner Guide",
+    "title": "Best Starter Unit Anime Crusaders X (2026) – How to Play",
+    "description": "Master the basics with our Anime Crusaders X beginner guide on Roblox. Learn the core gameplay loop, first 15-minute progression steps, controls table.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Best Starter Unit Anime Crusaders X: Step-by-Step Starter Walkthrough",
+      "lead": "The best starter unit in Anime Crusaders X is the one you already own that can help with the wave your squad struggles to stop. Start with the characters you can field now rather than spending resources to chase a specific name. In your first attempt, note where enemies first get past your team, even if the run continues. Leveling can unlock new abilities, so check what a candidate can do at its current level before counting on a later unlock. The checklist and reference table below show what to watch during that first run and how to use it to make your first upgrade decision.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "summon-units-and-field-a-squad-to-stop-enemy-waves",
+        "heading": "Summon Units and Field a Squad to Stop Enemy Waves",
+        "intro": "Anime Crusaders X ties its opening decisions to three actions: summon characters, field a team, and level units to unlock abilities. Summoning adds characters to your roster, giving you more options to consider. It does not develop the units you already have. Leveling is the separate step that can unlock new abilities for a unit.",
+        "paragraphs": [
+          "Once you have characters to deploy, arrange them as a squad to defend against incoming enemy waves. The immediate goal is to stop enemies from advancing past your team. Watch how the squad performs during a run, then use what you observed to decide whether you need another character or should develop someone already on your roster.",
+          "Keep those choices distinct when you assess a starter unit. A newly summoned character may broaden your lineup, while leveling a current unit may add an ability that changes what it can contribute. Check the unit’s present abilities before relying on an unlock it has not reached."
+        ],
+        "table": {
+          "caption": "Best Starter Unit Anime Crusaders X at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Summon Units and Field a Squad to Stop Enemy Waves",
+              "Anime Crusaders X ties its opening decisions to three actions: summon characters, field a team, and level units to unlock abilities."
+            ],
+            [
+              "Use Your First Run to Find the Wave That Needs Help",
+              "Start with one stage and the units already on your roster."
+            ],
+            [
+              "Compare Starter Candidates by What They Can Do Right Now",
+              "Compare each starter candidate with the teammate they would replace, not just with the other units on your roster."
+            ],
+            [
+              "Test One Lineup Change Before Spending on an Upgrade",
+              "Replay the same stage with one swap and no upgrades."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "use-your-first-run-to-find-the-wave-that-needs-help",
+        "heading": "Use Your First Run to Find the Wave That Needs Help",
+        "intro": "Start with one stage and the units already on your roster. The goal of this run is to identify where the lineup first struggles, so you can make a focused change later. Keep track of what your squad handles well as well as where enemies begin getting through.",
+        "paragraphs": [
+          "1. Choose the stage you want to clear and field your current lineup. Avoid opening the upgrade menu first, so you can see how the team performs before spending resources.",
+          "2. Watch the early part of the run and note which sections your squad handles comfortably. Those units are contributing to the lineup and should not be removed without considering what they cover.",
+          "3. Record the first point where enemies start getting through. This is the trouble spot to address, even if the run continues for a while afterward.",
+          "4. Separate that first sign of trouble from the point where the run ends. For example, your squad might first let enemies through during one wave, then keep going until a later wave becomes unmanageable. Write down the earlier problem, since that is where a lineup change may help.",
+          "5. Before opening an upgrade menu, complete this run note: “Stage: ; what went well: ; first trouble spot: ; unit or coverage I may need: .” Keep the characters that handle most of the stage in mind when considering a replacement."
+        ]
+      },
+      {
+        "id": "compare-starter-candidates-by-what-they-can-do-right-now",
+        "heading": "Compare Starter Candidates by What They Can Do Right Now",
+        "intro": "Compare each starter candidate with the teammate they would replace, not just with the other units on your roster. For the wave you flagged, name the job you need done: help stop a group that gets through together, for example, or finish off an enemy that keeps surviving on its own.",
+        "paragraphs": [
+          "Suppose one candidate can already help against groups, while another would need to unlock a new ability to do the same job. The first is the better fit for that gap today. But if bringing them in means dropping the teammate who reliably finishes off lone enemies, the swap could solve one problem and leave you with another.",
+          "For a broader comparison by role, cost, and coverage, see the Anime Crusaders X units guide."
+        ],
+        "bullets": [
+          "Check the candidate's current abilities. Look for an ability that addresses the specific problem you saw, rather than one that simply adds more of what your squad already does well.",
+          "Check what depends on leveling. Set aside any ability the candidate hasn't unlocked yet, so you don't give them credit for a job they can't do at their current level.",
+          "Check what you'd give up. Name the job the outgoing teammate handles and identify who would cover it after the swap. If no one can, compare the two candidates against a different slot rather than assuming that job is expendable."
+        ]
+      },
+      {
+        "id": "test-one-lineup-change-before-spending-on-an-upgrade",
+        "heading": "Test One Lineup Change Before Spending on an Upgrade",
+        "intro": "Replay the same stage with one swap and no upgrades. Pick a replacement you already own, keep the rest of the squad unchanged, and follow your original placements as closely as you can. When you reach the wave in your first-run note, compare what happens there: does the squad stop enemies that got through last time, or does it still struggle at the same point? Watch the waves your original squad handled well, too.",
+        "paragraphs": [
+          "If you're deciding which unit to try next, use the Anime Crusaders X meta guide to narrow your shortlist. Let the replay, not the ranking, decide whether a candidate is worth your first upgrade."
+        ],
+        "bullets": [
+          "If the swap fixes the trouble spot without making another wave harder, keep the new lineup and save your upgrade resources. You don't need to pay to solve a problem the swap already fixed.",
+          "If the target wave goes better but enemies start getting through on a wave you previously handled, retest the swap without spending. If the trade-off repeats, go back to the original lineup and try a different replacement rather than upgrading a unit that moved the problem elsewhere.",
+          "If the squad still struggles at the same spot and performs about the same elsewhere, hold off on upgrading the replacement. Try another unit from your roster, starting from the original lineup so you're still comparing just one change."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I upgrade first as a beginner in Anime Crusaders X?",
+        "answer": "Prioritize a unit you already use if its next ability would help with the part of the stage your squad struggles with. An unlock that solves a problem you are not having can wait. If you cannot tell what the upgrade would change about your next attempt, save the resources for now."
+      },
+      {
+        "question": "How can I get extra starting gems and rerolls?",
+        "answer": "The game advertises extra starting gems and rerolls for joining its Roblox group and liking the experience. Treat that as a separate offer from milestone codes announced for community goals. If you came looking for a code instead, use the codes guide for redemption steps."
+      },
+      {
+        "question": "Should I pick the highest-ranked unit for my first squad?",
+        "answer": "Use a ranking to narrow your choices, not to fill a slot automatically. A unit can rank well overall without helping on the stage you want to clear. If you are choosing between two characters you already own, check the tier list for the mode you plan to play rather than relying on the overall order alone."
+      }
+    ],
+    "relatedSlugs": [
+      "units",
+      "tier-list",
+      "verification"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "characters",
+    "pageType": "database",
+    "navLabel": "Characters",
+    "title": "Best Characters In Anime Crusaders X List (2026) – Stats",
+    "description": "All Anime Crusaders X characters on Roblox in one table: what each one does, how to get it, and which to prioritise first. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Best Characters In Anime Crusaders X: Full List, Stats & How to Get Them",
+      "lead": "For the best characters in Anime Crusaders X, start with the unit tier list and compare picks for the mode you play. A ranking can help you narrow your choices, but it does not tell you how to obtain a specific character. Summoning adds characters to your roster, while leveling gives units you already own access to new abilities. Keep those two decisions separate when weighing a new summon against an upgrade. The sections below explain what to compare before you commit to either.",
+      "eyebrow": "Database"
+    },
+    "sections": [
+      {
+        "id": "what-to-compare-before-choosing-a-character",
+        "heading": "What to Compare Before Choosing a Character",
+        "intro": "A useful character comparison needs three details for every named unit: what role it fills, what it contributes during a stage, and how you obtain it. Without those details, a list of names or partial stats cannot tell you whether a summon improves your current squad. Use the units guide at /units/ for the available role, cost, and upgrade comparisons.",
+        "paragraphs": [
+          "Start by checking whether a candidate fits the gap in your lineup. Damage-focused units can contribute offensive pressure, while support and tank roles affect how safely your formation handles enemy waves. Cost also matters because a strong unit can be difficult to use early if your team cannot deploy or upgrade it at the right time.",
+          "Treat acquisition and investment as separate checks. Confirm how a unit enters your roster, then review what it can do at its current level before spending upgrade materials. The comparison should also account for the mode you play, since a character that fits one stage or team plan may not solve the same problem everywhere."
+        ],
+        "table": {
+          "caption": "Best Characters In Anime Crusaders X at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What to Compare Before Choosing a Character",
+              "A useful character comparison needs three details for every named unit: what role it fills, what it contributes during a stage, and how you obtain it."
+            ],
+            [
+              "Summoning Adds Units; Leveling Unlocks Abilities",
+              "In Anime Crusaders X, your roster is the pool of characters you can build a squad from."
+            ],
+            [
+              "Shortlist Characters for the Mode You Play",
+              "Open the Anime Crusaders X tier list at /tier-list/ and go straight to its advice for Story, Infinite, or Expedition."
+            ],
+            [
+              "Test One Lineup Change Before Replacing a Unit",
+              "Play the stage with your current lineup first and note where it falls short."
+            ]
+          ]
+        },
+        "bullets": [
+          "Check the unit’s role before comparing its tier position.",
+          "Compare deployment and upgrade cost with the rest of your planned team.",
+          "Review current abilities separately from abilities unlocked through leveling.",
+          "Use the units guide at /units/ for role, cost, and upgrade details.",
+          "Use the tier list at /tier-list/ when you need rankings by mode."
+        ]
+      },
+      {
+        "id": "summoning-adds-units-leveling-unlocks-abilities",
+        "heading": "Summoning Adds Units; Leveling Unlocks Abilities",
+        "intro": "In Anime Crusaders X, your roster is the pool of characters you can build a squad from. Summoning expands that pool. For a stage, you field a squad from the characters you own and deploy those units to defend against waves of enemies. A newly summoned character gives you another option for that lineup, but it doesn't unlock anything on the units you already field.",
+        "paragraphs": [
+          "Before summoning, ask whether you need a different character or an ability that one of your current units can learn. Check what your owned unit can do at its current level before planning around an ability it hasn't unlocked. If that ability is the reason you want the unit in your squad, focus on leveling it. If the character you want to field isn't in your roster, leveling your current squad won't add it."
+        ]
+      },
+      {
+        "id": "shortlist-characters-for-the-mode-you-play",
+        "heading": "Shortlist Characters for the Mode You Play",
+        "intro": "Open the Anime Crusaders X tier list at /tier-list/ and go straight to its advice for Story, Infinite, or Expedition. Use the tier and role breakdown to narrow your shortlist before deciding who deserves your next upgrade.",
+        "paragraphs": [
+          "A high rank puts a unit on your shortlist; it doesn't automatically make that unit your first priority. If two candidates fill different roles, favor the one your lineup needs for the mode you're playing next. When you switch modes, check that advice again before carrying over the same upgrade priority."
+        ]
+      },
+      {
+        "id": "test-one-lineup-change-before-replacing-a-unit",
+        "heading": "Test One Lineup Change Before Replacing a Unit",
+        "intro": "Play the stage with your current lineup first and note where it falls short. Then replay the same stage with one unit swapped out. Keep the rest of the lineup and your usual approach as similar as possible. If you replace several units or change your approach in the same run, it’s harder to tell what made the difference.",
+        "paragraphs": [
+          "Pick one result to watch before you replay. If your usual lineup stalls at a particular wave, check whether the replacement gets you past it. If the new lineup gets past that wave but struggles at a later one your original lineup could handle, note both results. That tells you more about the trade-off than a better opening or a worse finish on its own.",
+          "If the difference is small, repeat the comparison before making the swap permanent. Keep the replacement if it consistently helps with the problem you set out to fix without creating a bigger one elsewhere in the stage. If it doesn’t, stick with your original lineup for that stage. For the full testing workflow, see the Anime Crusaders X Meta Guide."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do you unlock characters in Anime Crusaders X?",
+        "answer": "Summoning is how you add characters to your roster. If you already own the unit and are trying to access another ability, level that unit instead. Getting a new character and gaining access to more of an owned character's abilities are separate goals."
+      }
+    ],
+    "relatedSlugs": [
+      "tier-list",
+      "units",
+      "value-list"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "gojo-vs-sukuna",
+    "pageType": "guide",
+    "navLabel": "Gojo Vs Sukuna",
+    "title": "Gojo Vs Sukuna Anime Crusaders X (2026) – Tips & Strategy",
+    "description": "Get more out of gojo vs sukuna in Anime Crusaders X on Roblox: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for 2026.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Gojo Vs Sukuna Anime Crusaders X: Strategy, Key Mechanics & What to Avoid",
+      "lead": "If you searched for “Gojo vs Sukuna Anime Crusaders X,” don’t spend resources or change your squad based on the matchup name alone. First check whether the name you saw appears on a roster entry, a stage, or a game announcement. If it appears on a unit, check which abilities are available at its current level before deciding whether to upgrade. If it appears on a stage, read the objective before swapping anyone out of your lineup. Those checks tell you whether you need a unit comparison or a stage strategy.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "check-game-announcements-before-treating-gojo-vs-sukuna-as-an-event",
+        "heading": "Check Game Announcements Before Treating Gojo vs Sukuna as an Event",
+        "intro": "The game’s description says its communications server shares news and sneak peeks. Check those announcements for specific details before treating “Gojo vs Sukuna” as an event, boss fight, or progression requirement. The available game information does not confirm a matchup by that name or explain what players should do for one.",
+        "paragraphs": [
+          "Look for an announcement that names the content and explains what it is. A character name or matchup phrase by itself does not establish that there is a playable event, a stage objective, or a requirement to change your team. Until the game provides those details, avoid spending upgrade resources or rebuilding your squad solely because you saw the phrase.",
+          "If either name appears in your roster, check the unit’s current abilities before upgrading; the units guide covers broader team comparisons. If the name appears in a stage, use that stage’s displayed objective to decide whether your lineup needs to change. Those checks help identify whether you are looking at a unit choice or stage-specific content.",
+          "A standalone matchup strategy needs confirmed details about the activity and its requirements. Check the game’s announcements for that information before relying on predictions or treating the matchup as part of progression."
+        ],
+        "table": {
+          "caption": "Gojo Vs Sukuna Anime Crusaders X at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check Game Announcements Before Treating Gojo vs Sukuna as an Event",
+              "The game’s description says its communications server shares news and sneak peeks."
+            ],
+            [
+              "Check Current Abilities Before Upgrading a Unit",
+              "If Gojo or Sukuna appears in your roster, compare that unit with the teammate it would replace."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "check-current-abilities-before-upgrading-a-unit",
+        "heading": "Check Current Abilities Before Upgrading a Unit",
+        "intro": "If Gojo or Sukuna appears in your roster, compare that unit with the teammate it would replace. Leveling can unlock abilities, so make two separate comparisons: what the candidate adds to your lineup now, and what it would add after unlocking the ability you want. A later unlock can be a reason to invest, but it isn't a reason to make the swap early.",
+        "paragraphs": [
+          "Use the Anime Crusaders X units guide to compare candidates by role and cost once you know which abilities each can use."
+        ],
+        "bullets": [
+          "Read the candidate's ability descriptions and separate what it can use now from what still needs to be unlocked.",
+          "If a locked ability is the main reason you'd make the swap, check the level requirement shown in the game before spending resources. If you can't see the requirement, don't assume the next level will unlock it.",
+          "If the candidate already has the ability you need, test it in the same stage with the rest of your lineup unchanged. Watch whether it fixes the problem without losing something your original teammate was handling."
+        ]
+      }
+    ],
+    "faq": [],
+    "relatedSlugs": [
+      "verification",
+      "meta",
+      "team"
+    ],
+    "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "ai",
+    "pageType": "guide",
+    "navLabel": "AI",
+    "title": "Anime Crusaders X AI Guide (2026) – How It Works & Tips",
+    "description": "Anime Crusaders X AI explained on Roblox: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Anime Crusaders X AI Guide: How It Works & Best Tips",
+      "lead": "The available Anime Crusaders X game information does not document an in-game AI system, AI-controlled units, or an AI setting. The official listing describes a tower-defense game built around collecting characters, fielding a team against enemy waves, and leveling units to unlock abilities. For practical team decisions, compare what a unit can do at its current level with the job your squad needs, then test one change at a time on the same stage. The sections below explain what is confirmed, how to evaluate a possible AI feature in-game, and which team-building mistakes to avoid.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-the-game-listing-confirms-about-ai-and-combat",
+        "heading": "What the Game Listing Confirms About AI and Combat",
+        "intro": "The Roblox listing for Anime Crusaders X does not describe an AI mode, an AI toggle, or any controls for changing how units choose targets. If you’re looking for a specific feature, distinguish between a unit acting after you deploy it and a mode that takes over decisions such as where to place units. Seeing an attack after deployment does not, by itself, show that there’s an AI mode you can switch on.",
+        "paragraphs": [
+          "The combat and progression loop starts with your roster. You collect anime characters, choose which ones to bring, and place units along the enemy path to defend your base. Waves are what your lineup has to stop during a stage; leveling is what unlocks new abilities for your units. Those are separate parts of the loop: placing a character puts it to work in the defense, while raising its level changes what abilities it can bring to that defense.",
+          "If you see a control labeled AI or Auto in-game, read its description before using it. Look for the specific action it handles: choosing a target and placing a unit are different jobs, and a control for one does not imply it handles the other."
+        ],
+        "table": {
+          "caption": "Anime Crusaders X AI at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What the Game Listing Confirms About AI and Combat",
+              "The Roblox listing for Anime Crusaders X does not describe an AI mode, an AI toggle, or any controls for changing how units choose targets."
+            ],
+            [
+              "Use Unit Roles and Leveling to Make Team Decisions",
+              "Start with the wave that gives your squad trouble."
+            ],
+            [
+              "Test One Lineup Change Before Committing Resources",
+              "Start with the stage you want to clear and pick one result to track."
+            ],
+            [
+              "Avoid Assuming Automation or Future Abilities",
+              "Use a tier ranking to narrow your options, not to predict whether a unit will clear a particular stage."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "use-unit-roles-and-leveling-to-make-team-decisions",
+        "heading": "Use Unit Roles and Leveling to Make Team Decisions",
+        "intro": "Start with the wave that gives your squad trouble. If enemies are getting through with little damage taken, look at damage dealers (DPS) first. If your damage dealers are already doing their job, give a Support or Tank candidate a closer look, but check the unit's ability details to see whether it solves the problem. A role label helps you narrow the shortlist; the ability tells you why a unit belongs in the lineup.",
+        "paragraphs": [
+          "Leveling can unlock new abilities, so compare an upgrade to a unit you already field with bringing in a different unit at its current level. For a stage you're trying to clear now, favor the option that covers the gap with the least extra investment. If you're building for later stages, give the upgrade a specific goal: name the ability you want to unlock and the job it would take over.",
+          "For a closer look at role, cost, and team fit, use the Anime Crusaders X units guide."
+        ],
+        "bullets": [
+          "Before replacing a unit, name the job you would lose and decide who would cover it.",
+          "Before leveling a unit for a specific ability, check its unlock requirement and decide whether that ability is worth the investment."
+        ]
+      },
+      {
+        "id": "test-one-lineup-change-before-committing-resources",
+        "heading": "Test One Lineup Change Before Committing Resources",
+        "intro": "Start with the stage you want to clear and pick one result to track. If your usual lineup stalls at the same wave, use getting past that wave as your benchmark. Keep the units that handle the earlier waves, and choose a candidate you already own for the slot you want to change. Before swapping, write down what the new unit needs to fix and what the outgoing unit was doing well.",
+        "paragraphs": [
+          "Use the Anime Crusaders X Meta Guide to shortlist candidates and the Best Team Guide if you need help deciding which slot to change."
+        ],
+        "bullets": [
+          "Play the stage with your usual lineup and note where the run first starts to go wrong, not just where it ends.",
+          "Replay the same stage with one unit swapped in. Leave the rest of the lineup unchanged, hold off on upgrades between runs, and keep your approach with the other units as close to the first run as possible.",
+          "Check whether the swap gets you past the trouble spot without making an earlier wave harder. If the two runs were too different to compare, repeat the matchup before spending resources. If the swap solves one problem but creates another, note the trade-off before deciding whether to keep it."
+        ]
+      },
+      {
+        "id": "avoid-assuming-automation-or-future-abilities",
+        "heading": "Avoid Assuming Automation or Future Abilities",
+        "intro": "Use a tier ranking to narrow your options, not to predict whether a unit will clear a particular stage. Before benching a unit that already handles part of the stage well, ask what you would lose by replacing it. If the higher-ranked pick leaves that part of the stage exposed, its rank alone is not a reason to make the swap.",
+        "paragraphs": [
+          "Separate an ability you can use now from one the unit gains through leveling. If the locked ability is your main reason for picking the unit, treat it as a reason to consider a future upgrade, not a reason to change your lineup today. Before spending, check the unlock condition in-game rather than assuming the next level will be enough.",
+          "Don't build a lineup around automation you haven't seen work in-game. Likewise, if a run improves after you upgrade one unit and replace another, don't credit the improvement to either change on its own. That distinction matters when you're deciding which upgrade to pay for next."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does AI work in Anime Crusaders X?",
+        "answer": "The official game listing describes collecting characters, deploying a team against enemy waves, and leveling units to unlock abilities. It does not describe an AI system or explain AI-controlled combat, so the confirmed team decisions remain roster selection, deployment, and leveling."
+      },
+      {
+        "question": "Is AI worth it in Anime Crusaders X?",
+        "answer": "There is no documented AI feature to evaluate in the available game description. For roster choices, use the stage you want to clear as the test, compare a candidate with the teammate it would replace, and judge the result in a controlled run."
+      },
+      {
+        "question": "What is the best AI strategy in Anime Crusaders X?",
+        "answer": "No AI strategy is documented in the available game information. A practical team-testing approach is to identify what your current squad lacks, make one lineup change, and compare runs on the same stage so you can see whether that specific change helps."
+      }
+    ],
+    "relatedSlugs": [
+      "units",
+      "verification",
+      "meta"
+    ],
+    "lastReviewed": "2026-11-30",
     "parentSlug": "",
     "screenshots": []
   }
