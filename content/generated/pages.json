@@ -407,7 +407,10 @@
       "meta",
       "team",
       "mythic",
-      "beginner-guide"
+      "beginner-guide",
+      "build",
+      "etou",
+      "release"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -558,7 +561,10 @@
       "value-list",
       "team",
       "beginner-guide",
-      "characters"
+      "characters",
+      "build",
+      "etou",
+      "release"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -686,7 +692,8 @@
       "tier-list",
       "codes",
       "verification",
-      "units"
+      "units",
+      "release"
     ],
     "lastReviewed": "2026-11-16"
   },
@@ -798,7 +805,9 @@
       "tier-list",
       "codes",
       "team",
-      "mythic"
+      "mythic",
+      "build",
+      "etou"
     ],
     "lastReviewed": "2026-11-24",
     "parentSlug": "",
@@ -1310,6 +1319,325 @@
       "value-list"
     ],
     "lastReviewed": "2026-11-30",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "build",
+    "pageType": "guide",
+    "navLabel": "Build",
+    "title": "Anime Crusaders X Build Guide (2026) – How It Works & Tips",
+    "description": "Anime Crusaders X Build explained on Roblox: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Anime Crusaders X Build Guide: How It Works & Best Tips",
+      "lead": "For an Anime Crusaders X build, choose the squad you can field now, then level a unit when its next ability would help with the stage you want to clear. Treat the lineup for your next run and the lineup you’re working toward as two separate plans. Leveling unlocks abilities, so check what a candidate can do at its current level before giving it a slot. If you’re testing an unlock, keep the lineup the same so you can compare the unit before and after leveling. The table and steps below show what to check before you commit.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "summon-for-your-roster-field-a-squad-and-level-units-for-abilities",
+        "heading": "Summon for Your Roster, Field a Squad, and Level Units for Abilities",
+        "intro": "An Anime Crusaders X build starts with three separate decisions. Summon characters to expand your roster, choose which of those characters to field against enemy waves, and level individual units to unlock abilities. A new recruit gives you another option; it doesn't have to take a spot in your squad.",
+        "paragraphs": [
+          "Use the choices below to match your next action to what you need. For example, if you already own a character you want to try on the next stage, that's a squad decision, not a reason to summon again. If you want an ability from a character you already field, that's a leveling decision, not a reason to replace them.",
+          "If you're deciding between two characters you already own, the units guide can help you compare their roles and costs."
+        ],
+        "table": {
+          "caption": "Anime Crusaders X Build at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Summon for Your Roster, Field a Squad, and Level Units for Abilities",
+              "An Anime Crusaders X build starts with three separate decisions."
+            ],
+            [
+              "Plan the Next Run Around Abilities You Can Use Now",
+              "Start with the stage you want to clear and the job your squad needs filled."
+            ],
+            [
+              "Test an Ability Unlock Without Changing the Squad",
+              "Before leveling the unit, play the stage once and pick one result to compare."
+            ],
+            [
+              "Keep the Current Build When a Replacement Costs You More Than It Adds",
+              "A candidate can solve one trouble spot and still make the squad less reliable overall."
+            ]
+          ]
+        },
+        "bullets": [
+          "Summon when you want more characters to choose from. The immediate result is a broader roster, even if your squad stays the same.",
+          "Choose your squad when you need to decide who will play the next stage. Pick from your roster without assuming every character you collect needs a slot.",
+          "Level a unit when the change you want is an ability that character can unlock. This improves an option you already have rather than adding a new one."
+        ]
+      },
+      {
+        "id": "plan-the-next-run-around-abilities-you-can-use-now",
+        "heading": "Plan the Next Run Around Abilities You Can Use Now",
+        "intro": "Start with the stage you want to clear and the job your squad needs filled. In your first attempt, note where enemies first get past your team, even if you continue the run. That gives you a specific problem to solve instead of a vague reason to level or replace a unit.",
+        "paragraphs": [
+          "Before choosing a candidate, separate its contribution into two parts: what it can do at its current level and what the squad would gain after a future ability unlock. Leveling unlocks abilities, so only count an ability as part of the current plan once the unit can use it. For help identifying a weak wave or stage pressure point, see the Meta guide.",
+          "For example, suppose one candidate can help with the wave you struggle against now, while another may help only after unlocking a relevant ability. The second option could suit a later plan, but its locked ability does not solve the next run by itself. Compare both candidates against the same stage and the same job, then choose based on what you can field today. Keep the future option on a separate progression plan if its later ability still fits your goal."
+        ],
+        "bullets": [
+          "Stage to clear: Name the specific stage or run you are preparing for.",
+          "Job to fill: Describe the trouble spot you observed, such as the point where enemies first get past the squad.",
+          "Candidate at current level: Write down the help available before another level or ability unlock.",
+          "Candidate after unlock: Record the additional contribution you expect only once the relevant ability is available.",
+          "Next-run choice: Favor the candidate whose current contribution matches the job you identified; treat a locked ability as a future possibility."
+        ]
+      },
+      {
+        "id": "test-an-ability-unlock-without-changing-the-squad",
+        "heading": "Test an Ability Unlock Without Changing the Squad",
+        "intro": "Before leveling the unit, play the stage once and pick one result to compare. If the ability is meant to help stop enemies from slipping past your defense, note the wave where the first enemy gets through. If both runs end in a clear, that detail can still tell you whether the squad handled the trouble spot better.",
+        "paragraphs": [
+          "Once the ability unlocks, replay the same stage with the same squad. Match your placement and deployment order as closely as you can, especially on the approach to the wave you’re watching. If you have to change the setup, jot down what changed rather than treating the two runs as a clean comparison.",
+          "A short run log is enough. Use the same details for both attempts so you can compare them side by side:"
+        ],
+        "bullets": [
+          "Before leveling, record the stage, the unit’s level, and what happened at the target wave.",
+          "After unlocking the ability, record the unit’s new level, what happened at that same wave, and any differences in how you played.",
+          "Compare the target wave first. If enemies got through later or not at all, the leveled unit helped in that run, but the comparison doesn’t tell you how much of the gain came from the ability itself.",
+          "Save any teammate swap for a separate run. If you replace someone while testing the unlock, a better result could come from the leveled unit, the new teammate, or the two working together."
+        ]
+      },
+      {
+        "id": "keep-the-current-build-when-a-replacement-costs-you-more-than-it-adds",
+        "heading": "Keep the Current Build When a Replacement Costs You More Than It Adds",
+        "intro": "A candidate can solve one trouble spot and still make the squad less reliable overall. Start with the stage you want to clear and the characters you already field. Keep the teammates handling most of the stage, then judge a replacement by both the problem it addresses and the contribution you would give up.",
+        "paragraphs": [
+          "For example, imagine a candidate helps stop the wave that currently breaks through, but replacing a teammate leaves another part of the stage harder to manage. That result makes the candidate worth testing; it does not automatically make them the better permanent choice. Check what the candidate can do at its current level before counting on an ability that leveling may unlock."
+        ],
+        "bullets": [
+          "Name the specific wave or stage problem the candidate should fix.",
+          "Identify the teammate who would lose a slot and note what that character currently contributes.",
+          "Try the candidate and check whether the trouble spot improves without overlooking weaker results elsewhere.",
+          "Keep the replacement only if its contribution fits the stage better overall; otherwise, retain the current lineup and reconsider after a relevant ability becomes available.",
+          "Use the team guide to compare lineup choices in more detail."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is it worth changing my build for a higher-ranked unit?",
+        "answer": "Use the rank to decide which candidates to look at first, not which teammate to replace. A highly ranked unit is worth considering when you can name what you need it to do on your target stage. If you can’t, keep it on the shortlist rather than changing a lineup that already works."
+      },
+      {
+        "question": "When should I start working on my build?",
+        "answer": "Start with the characters you already own. You don’t need to wait for a particular summon to put together a lineup for your next stage. Pick from the units you can field now so your first decision is about what to play, not what to spend resources chasing."
+      },
+      {
+        "question": "What should I avoid when choosing a Mythic for my build?",
+        "answer": "Don’t treat a Mythic recommendation as a pick for every mode you play. Start with the tier list for the mode you’re building around, then ask whether the candidate helps on the wave that’s holding you back. That gives you a reason to consider the unit beyond its rarity."
+      }
+    ],
+    "relatedSlugs": [
+      "units",
+      "verification",
+      "meta"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "etou",
+    "pageType": "guide",
+    "navLabel": "Etou",
+    "title": "Anime Crusaders X Etou Explained (2026) – Mechanics",
+    "description": "Etou in Anime Crusaders X on Roblox: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Anime Crusaders X Etou Explained: Mechanics, Tips & Mistakes",
+      "lead": "The available Anime Crusaders X details do not explain an Etou mechanic or identify an Etou unit, so this guide cannot give Etou-specific stats, unlock steps, or a ranking. For a useful investment check, compare what a candidate can do at its current level with the job your team needs on the stage you want to clear. Leveling unlocks abilities, and a tier ranking is only a shortlist. The sections below show how to assess a candidate, test a lineup change, and decide whether an upgrade helps; see the units guide for broader team comparisons.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "check-what-the-candidate-can-do-at-its-current-level",
+        "heading": "Check What the Candidate Can Do at Its Current Level",
+        "intro": "In Anime Crusaders X, you defend your base by deploying collectible units against waves of enemies. Before spending resources on a candidate, check which abilities it has unlocked at its current level. Then ask a specific question: which of those abilities would help at the point where your defense falls short?",
+        "paragraphs": [
+          "Treat a later unlock as a reason to consider leveling the unit, not as part of what it brings to your lineup today. If the ability you want is still locked, check the level requirement before spending. A unit can be worth building for later without being the right choice for your next attempt.",
+          "Compare candidates by role before comparing cost. If enemies survive the damage your lineup deals, look first at DPS candidates. If your damage dealers already cover that job, consider whether a Support or Tank would address the gap instead. The role narrows your options; the unit's unlocked abilities tell you whether it can actually fill the slot.",
+          "When two candidates can do the same job now, weigh what each would cost to get ready. For example, if one DPS unit already has the ability you need and the other needs more levels to unlock it, the first is the more practical choice for an immediate clear. That does not make it the better long-term investment; it means you can use it for the job without paying for another unlock."
+        ],
+        "table": {
+          "caption": "Anime Crusaders X Etou at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check What the Candidate Can Do at Its Current Level",
+              "In Anime Crusaders X, you defend your base by deploying collectible units against waves of enemies."
+            ],
+            [
+              "Test One Lineup Change on the Stage You Want to Clear",
+              "Run your usual Anime Crusaders X lineup on the stage you want to clear before swapping anyone out."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "test-one-lineup-change-on-the-stage-you-want-to-clear",
+        "heading": "Test One Lineup Change on the Stage You Want to Clear",
+        "intro": "Run your usual Anime Crusaders X lineup on the stage you want to clear before swapping anyone out. Note the wave and stretch of path where an enemy first slips through, even if you recover and keep going. Record where the run ends separately. If the first leak happens well before the wave that ends the run, repeat your usual setup once to see which problem shows up again. Use the recurring problem as the target for your swap.",
+        "paragraphs": [
+          "Before choosing a slot to change, write down what the replacement needs to fix and what the outgoing unit already handles. For example, if enemies keep slipping past a bend but the outgoing unit helps catch them farther along the path, check both spots on the next run. Stopping the leak at the bend is only part of the test: you also want to know whether the rest of the lineup can handle what reaches the second spot.",
+          "Replay the same stage with only that slot changed. Keep your other units, placements, and upgrade order as close to the first run as practical. If the candidate needs a different placement to cover the trouble spot, adjust that unit without moving the rest of the team. Avoid upgrading the candidate between attempts: the goal is to test the swap you can make now, not a swap and an upgrade at the same time.",
+          "Compare what happens at the original trouble spot before looking at the final result. If the swap stops the leak but the run still ends on the same wave, it helped with the problem you picked without getting you to a clear. If you reach a later wave but enemies start getting through earlier, look at where that new leak occurs and what the outgoing unit used to cover. A later finish is useful, but it doesn't tell you on its own whether the team is more reliable.",
+          "If one attempt looks better but you also changed how you played it, repeat the swap before spending resources. If the results are still mixed, put the original unit back for another run. Seeing the old problem return after you undo the swap gives you a clearer reason to keep the candidate than a single good attempt does."
+        ],
+        "bullets": [
+          "Keep the replacement for this stage if it repeatedly handles the target wave better without opening a gap that costs you the clear.",
+          "Restore the original lineup if the swap moves the problem elsewhere, then test a different slot without changing the rest of the team."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I check before investing in a candidate?",
+        "answer": "Start with the stage you want to clear and the job your lineup needs. Check what the candidate can do at its current level, then consider any abilities that leveling may unlock. Compare the candidate with the unit it would replace so the decision accounts for both the help gained and the contribution lost."
+      },
+      {
+        "question": "How can I tell whether a lineup change helped?",
+        "answer": "Use the same stage for both attempts and change only one unit. Note where enemies first get past your team, then compare that point after the swap. Keeping the rest of the lineup unchanged makes it easier to judge what the replacement contributed."
+      },
+      {
+        "question": "Should a high tier ranking decide which unit I use?",
+        "answer": "Use rankings to narrow your candidates, then judge them against your own stage and lineup. A strong ranking does not guarantee that a unit will solve the wave your team is struggling with, and a candidate's current abilities matter when deciding whether it can help now."
+      }
+    ],
+    "relatedSlugs": [
+      "units",
+      "verification",
+      "meta"
+    ],
+    "lastReviewed": "2026-12-06",
+    "parentSlug": "",
+    "screenshots": []
+  },
+  {
+    "enabled": true,
+    "slug": "release",
+    "pageType": "guide",
+    "navLabel": "Release",
+    "title": "Release Anime Crusaders X (2026) – Tips & Strategy",
+    "description": "Get more out of release in Anime Crusaders X on Roblox: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Roblox.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Release Anime Crusaders X: Strategy, Key Mechanics & What to Avoid",
+      "lead": "Release Anime Crusaders X refers to the game’s Roblox release status, not a documented progression mechanic or upgrade system. Anime Crusaders X is listed as a live [RELEASE] experience by developer 32x. The official game description presents it as a tower defense game where players collect characters, field a team against enemy waves, and level units to unlock abilities. Those details describe gameplay, while the release label identifies the experience’s status. The sections below explain how to interpret the label, check official announcements, and keep release information separate from team-building decisions.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "how-the-roblox-release-label-applies-to-anime-crusaders-x",
+        "heading": "How the Roblox Release Label Applies to Anime Crusaders X",
+        "intro": "The [RELEASE] tag appears with Anime Crusaders X on Roblox, where the experience is attributed to 32x. Read that tag as a publication-status marker attached to the game listing. Together, the game name and developer attribution give you concrete details to compare when locating the experience.",
+        "paragraphs": [
+          "For a search such as “release anime crusaders x,” the relevant question is whether the game has been published and which listing the release information describes. The listed experience carries the [RELEASE] label. That label alone leaves the original launch date, individual patch dates, and the contents of a particular update unresolved.",
+          "Keep the label’s scope in mind when reading a page title or search result. A claim about a new feature, changed requirement, or added reward needs an announcement that addresses that specific change. The word “release” by itself supplies only the listing’s status context.",
+          "For the dedicated release and update status guide, visit /updates/. Use that page when your question concerns launch timing, patch notes, or announced changes. Keeping those date-specific questions together makes it easier to follow the status information relevant to the version you intend to play."
+        ],
+        "table": {
+          "caption": "Release Anime Crusaders X at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How the Roblox Release Label Applies to Anime Crusaders X",
+              "The [RELEASE] tag appears with Anime Crusaders X on Roblox, where the experience is attributed to 32x."
+            ],
+            [
+              "Where to Check Release and Update Announcements",
+              "Start with the official Anime Crusaders X listing on Roblox, then check the game's communications server for developer news and sneak peeks."
+            ],
+            [
+              "What the Official Game Description Says About Play",
+              "Anime Crusaders X is described as an anime tower defense game."
+            ],
+            [
+              "How to Use Release Information When Planning Your Team",
+              "The [RELEASE] label helps identify Anime Crusaders X as a live Roblox experience."
+            ],
+            [
+              "Avoid Treating Unconfirmed Claims as Release Details",
+              "Use the Roblox game listing and the developer’s communications server to check release and update announcements."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "where-to-check-release-and-update-announcements",
+        "heading": "Where to Check Release and Update Announcements",
+        "intro": "Start with the official Anime Crusaders X listing on Roblox, then check the game's communications server for developer news and sneak peeks. Open the listing by 32x first so you know you're looking at the right experience. Use the server named in the game description rather than an invite shared in a comment or repost.",
+        "paragraphs": [
+          "If you're checking whether a change is already live, look for patch notes or a release notice that says the change went live. A sneak peek can be official without confirming that the content is playable. When a community post mentions an update, find the original announcement and check what it actually says before relying on the repost.",
+          "For the current release status and a closer look at where to find patch notes, see the Anime Crusaders X updates guide at /updates/."
+        ],
+        "bullets": [
+          "Check the Roblox description for any code milestones the developer is currently advertising. A milestone target alone does not tell you whether the code has been posted.",
+          "Check the communications server for the developer's code announcements, news, and previews."
+        ]
+      },
+      {
+        "id": "what-the-official-game-description-says-about-play",
+        "heading": "What the Official Game Description Says About Play",
+        "intro": "Anime Crusaders X is described as an anime tower defense game. Its official description gives a simple picture of play: collect characters, lead a team of units against waves of enemies, and level those units to unlock abilities. The Roblox release label identifies the experience’s status; these character and team features are the gameplay details to look at when deciding whether the game’s play style interests you.",
+        "paragraphs": [
+          "The description frames the characters as heroes brought together to face threats across multiple worlds. In practical terms, it points players toward building a squad from collected characters and using that team to defend against advancing enemy waves. It does not provide a detailed account of stages, unit roles, placement rules, or ability effects, so those specifics should not be inferred from the release label.",
+          "Leveling is the one progression detail named in the description: it can unlock unit abilities. That means a character’s available abilities may depend on its level, but the description does not list unlock thresholds or explain how each ability works. Check a unit’s in-game information for its current abilities before planning around a particular effect.",
+          "The description also mentions summoning heroes, but it does not explain summon rates or guarantee a particular character. Treat collection, team defense, and leveling as the confirmed overview, then use the in-game screens for details about individual units and their abilities."
+        ]
+      },
+      {
+        "id": "how-to-use-release-information-when-planning-your-team",
+        "heading": "How to Use Release Information When Planning Your Team",
+        "intro": "The [RELEASE] label helps identify Anime Crusaders X as a live Roblox experience. It does not tell you which units to choose or what to upgrade. For roster decisions, use the units guide: it covers unit roles, abilities, and how leveling unlocks abilities.",
+        "paragraphs": [
+          "When considering an investment, compare what a unit can do at its current level with the abilities it may unlock through leveling. Check the guide for details on how to weigh those factors alongside role and cost. Release and update announcements belong in the updates guide; keep those status checks separate from your team choices."
+        ]
+      },
+      {
+        "id": "avoid-treating-unconfirmed-claims-as-release-details",
+        "heading": "Avoid Treating Unconfirmed Claims as Release Details",
+        "intro": "Use the Roblox game listing and the developer’s communications server to check release and update announcements. Before acting on a claim, confirm that it appears in one of those official channels and applies to Anime Crusaders X. A post or message repeating a claim does not establish that it is an official update. The game listing describes the experience as a live release, but that label does not confirm the timing or contents of any particular update. For the current status and where to find patch notes, see the Anime Crusaders X updates guide. Keep announcement checks separate from team choices; the units guide covers how to assess your roster.",
+        "paragraphs": [
+          "Use the Roblox game listing and the developer’s communications server to check release and update announcements. Before acting on a claim, confirm that it appears in one of those official channels and applies to Anime Crusaders X. A post or message repeating a claim does not establish that it is an official update. The game listing describes the experience as a live release, but that label does not confirm the timing or contents of any particular update. For the current status and where to find patch notes, see the Anime Crusaders X updates guide. Keep announcement checks separate from team choices; the units guide covers how to assess your roster."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is release a progression mechanic in Anime Crusaders X?",
+        "answer": "The available game description identifies Anime Crusaders X as a live Roblox experience with collectible characters, team-based wave defense, and unit leveling. It does not describe a progression system named “release.” For character and team decisions, use the units guide at /units/."
+      },
+      {
+        "question": "Where can I check whether Anime Crusaders X is released?",
+        "answer": "The Roblox listing identifies Anime Crusaders X as a live [RELEASE] experience by developer 32x. The dedicated release and update page at /updates/ covers the current status and where to look for official announcements."
+      },
+      {
+        "question": "Where are Anime Crusaders X updates announced?",
+        "answer": "The game’s official listing and the communications server promoted in its description are the stated places to check for announcements. Consult /updates/ for the release-status guide, and treat claims that are not confirmed through those channels cautiously."
+      }
+    ],
+    "relatedSlugs": [
+      "units",
+      "updates",
+      "verification"
+    ],
+    "lastReviewed": "2026-12-06",
     "parentSlug": "",
     "screenshots": []
   }
